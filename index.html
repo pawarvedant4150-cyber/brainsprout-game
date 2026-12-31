@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>BrainSprout — Kids Mobile Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- HOME SCREEN: AGE CATEGORY SELECTOR -->
+    <section id="home-screen" class="screen active">
+      <header class="home-header">
+        <div class="top-row">
+          <div class="star-pill">⭐ <span id="total-stars">0</span></div>
+          <button id="parent-btn" class="icon-btn">🔒 Parents</button>
+        </div>
+        <h1 class="game-title">🌱 BrainSprout</h1>
+        <p class="subtitle">Pick your age group to start playing!</p>
+      </header>
+
+      <main class="age-grid">
+        <button class="age-card card-sprout" data-age="3-5">
+          <div class="card-emoji">🐣</div>
+          <div class="card-info">
+            <span class="age-badge">Ages 3–5</span>
+            <h2>Little Sprouts</h2>
+            <p>Color &amp; Animal Pop • Voice Guided</p>
+          </div>
+        </button>
+
+        <button class="age-card card-explorer" data-age="6-8">
+          <div class="card-emoji">🦊</div>
+          <div class="card-info">
+            <span class="age-badge">Ages 6–8</span>
+            <h2>Junior Explorers</h2>
+            <p>Math &amp; Word Catch • Star Challenges</p>
+          </div>
+        </button>
+
+        <button class="age-card card-master" data-age="9-12">
+          <div class="card-emoji">🦉</div>
+          <div class="card-info">
+            <span class="age-badge">Ages 9–12</span>
+            <h2>Master Minds</h2>
+            <p>Logic &amp; Memory Matrix • Speed Streaks</p>
+          </div>
+        </button>
+      </main>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section id="game-screen" class="screen">
+      <header class="game-topbar">
+        <button id="back-btn" class="icon-btn" aria-label="Back to Home">⬅ Home</button>
+        <div id="mode-title" class="mode-title">Mode</div>
+        <div class="star-pill">⭐ <span id="session-score">0</span></div>
+      </header>
+
+      <main id="game-area" class="game-area"></main>
+    </section>
+
+    <!-- PARENTAL GATE MODAL -->
+    <div id="parent-modal" class="modal hidden">
+      <div class="modal-card">
+        <h3>🔒 Parent Gate</h3>
+        <div id="gate-challenge">
+          <p id="gate-question" class="subtitle">Solve to unlock settings:</p>
+          <input id="gate-input" type="number" class="gate-input" placeholder="Answer" />
+          <div class="modal-actions">
+            <button id="gate-submit" class="voice-btn">Unlock</button>
+            <button id="gate-close" class="icon-btn">Cancel</button>
+          </div>
+          <p id="gate-error" class="gate-error"></p>
+        </div>
+
+        <div id="parent-controls" class="hidden">
+          <p class="subtitle">Manage sound and saved progress.</p>
+          <div class="modal-actions" style="flex-direction: column;">
+            <button id="toggle-sound" class="voice-btn">🔊 Sound &amp; Voice: ON</button>
+            <button id="reset-progress" class="icon-btn" style="background:#fee2e2; color:#b91c1c;">
+              🗑️ Reset All Stars &amp; High Scores
+            </button>
+            <button id="close-controls" class="icon-btn">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="game_3_5.js"></script>
+  <script src="game_6_8.js"></script>
+  <script src="game_9_12.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
