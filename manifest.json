@@ -5,5 +5,18 @@
   "display": "standalone",
   "background_color": "#dbeafe",
   "theme_color": "#38bdf8",
-  "description": "Age-adaptive mobile educational arcade game for kids ages 3-12."
+  "description": "Age-adaptive mobile educational arcade game for kids ages 3-12.",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
