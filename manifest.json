@@ -1,0 +1,9 @@
+{
+  "name": "BrainSprout — Kids Mobile Game",
+  "short_name": "BrainSprout",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#dbeafe",
+  "theme_color": "#38bdf8",
+  "description": "Age-adaptive mobile educational arcade game for kids ages 3-12."
+}

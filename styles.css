@@ -432,3 +432,53 @@ body {
   font-weight: 700;
   min-height: 20px;
 }
+/* AVATAR SHOP */
+.top-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 6px 0;
+}
+
+.shop-item {
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 10px 6px;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.shop-item.unlocked {
+  border-color: #38bdf8;
+  background: #f0f9ff;
+}
+
+.shop-item.equipped {
+  border-color: #22c55e;
+  background: #dcfce7;
+}
+
+.shop-emoji {
+  font-size: 2rem;
+}
+
+.shop-name {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.shop-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #475569;
+}

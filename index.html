@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#38bdf8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
   <title>BrainSprout — Kids Mobile Game</title>
+  <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -13,9 +16,12 @@
       <header class="home-header">
         <div class="top-row">
           <div class="star-pill">⭐ <span id="total-stars">0</span></div>
-          <button id="parent-btn" class="icon-btn">🔒 Parents</button>
+          <div class="top-actions">
+            <button id="shop-btn" class="icon-btn">🎁 Shop</button>
+            <button id="parent-btn" class="icon-btn">🔒 Parents</button>
+          </div>
         </div>
-        <h1 class="game-title">🌱 BrainSprout</h1>
+        <h1 class="game-title"><span id="player-avatar">🌱</span> BrainSprout</h1>
         <p class="subtitle">Pick your age group to start playing!</p>
       </header>
 
@@ -60,6 +66,16 @@
       <main id="game-area" class="game-area"></main>
     </section>
 
+    <!-- AVATAR SHOP MODAL -->
+    <div id="shop-modal" class="modal hidden">
+      <div class="modal-card">
+        <h3>🎁 Avatar Shop</h3>
+        <p id="shop-msg" class="subtitle">Spend stars to unlock mascots!</p>
+        <div id="shop-grid" class="shop-grid"></div>
+        <button id="shop-close" class="icon-btn">Close</button>
+      </div>
+    </div>
+
     <!-- PARENTAL GATE MODAL -->
     <div id="parent-modal" class="modal hidden">
       <div class="modal-card">
@@ -93,5 +109,6 @@
   <script src="game_6_8.js"></script>
   <script src="game_9_12.js"></script>
   <script src="app.js"></script>
+  <script src="shop.js"></script>
 </body>
 </html>
