@@ -103,7 +103,11 @@
       </div>
     </div>
   </div>
-
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js");
+  }
+</script>
   <script src="audio.js"></script>
   <script src="game_3_5.js"></script>
   <script src="game_6_8.js"></script>
